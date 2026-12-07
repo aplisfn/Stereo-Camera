@@ -4,7 +4,7 @@ Mata kuliah: Pengolahan Citra dan Video\
 Nama: Alvis Shohan Fawwaz Nizar\
 NRP: 5024241019
 
-**Video demo:** \https://drive.google.com/file/d/1wWTQEyVimFRDEZ3N6lUuor3epwcqqmnb/view?usp=sharing\
+**Video demo:** https://drive.google.com/file/d/1wWTQEyVimFRDEZ3N6lUuor3epwcqqmnb/view?usp=sharing
 
 ## 1. Setup
 
