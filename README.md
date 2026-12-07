@@ -186,49 +186,24 @@ untuk membaca video dan menampilkan jendela program.
 
 ## 8. Evaluasi Hasil Pengukuran
 
-Ukuran sebenarnya diperoleh menggunakan meteran dan penggaris: tinggi
-badan 171 cm, tinggi botol 32 cm, lebar botol 9,0 cm, serta jarak
-subjek ke kamera 265 cm.
+Ukuran sebenarnya diperoleh menggunakan meteran dan penggaris: tinggi badan 171 cm, tinggi botol 32 cm, lebar botol 9,0 cm, serta jarak subjek ke kamera 265 cm.
 
-Tabel berikut merangkum hasil pengukuran dari `results.csv`. Nilai
-ditulis dalam bentuk rata-rata ± standar deviasi.
+Tabel berikut merangkum hasil pengukuran dari `results.csv`. Nilai ditulis dalam bentuk rata-rata ± standar deviasi.
 
-  ------------------------------------------------------------------------
-  Pengukuran      Jumlah data         Ukuran   Hasil stereo          Error
-                                  sebenarnya           (cm) 
-                                        (cm)                
-  ------------ -------------- -------------- -------------- --------------
-  Jarak subjek              7          265,0  264,96 ± 1,91          0,02%
+| Pengukuran | Jumlah Data | Ukuran Sebenarnya (cm) | Hasil Stereo (cm) | Error |
+|:---|---:|---:|---:|---:|
+| Jarak subjek | 7 | 265,0 | 264,96 ± 1,91 | 0,02% |
+| Tinggi badan manual | 8 | 171,0 | 171,50 ± 1,49 | 0,29% |
+| Tinggi badan otomatis | 2 | 171,0 | 171,12 ± 2,89 | 0,07% |
+| Tinggi badan otomatis (kaki terpotong) | 17 | 171,0 | 175,24 ± 1,87 | 2,48% |
+| Tinggi botol | 12 | 32,0 | 31,54 ± 1,04 | 1,43% |
+| Lebar botol | 7 | 9,0 | 8,73 ± 0,56 | 3,03% |
 
-  Tinggi badan              8          171,0  171,50 ± 1,49          0,29%
-  manual                                                    
+Hasil pengukuran tinggi badan manual memiliki rata-rata 171,50 cm, cukup dekat dengan tinggi sebenarnya 171 cm. Pengukuran otomatis dengan posisi kaki utuh juga memberikan hasil yang mendekati nilai sebenarnya. Namun, ketika kaki sedikit terpotong oleh frame, rata-rata hasil pengukuran meningkat menjadi 175,24 cm.
 
-  Tinggi badan              2          171,0  171,12 ± 2,89          0,07%
-  otomatis                                                  
-
-  Tinggi badan             17          171,0  175,24 ± 1,87          2,48%
-  otomatis                                                  
-  (kaki                                                     
-  terpotong)                                                
-
-  Tinggi botol             12           32,0   31,54 ± 1,04          1,43%
-
-  lebar                  7            9,0    8,73 ± 0,56          3,03%
-  botol                                                     
-  ------------------------------------------------------------------------
-
-Hasil pengukuran tinggi badan manual memiliki rata-rata 171,50 cm, cukup
-dekat dengan tinggi sebenarnya 171 cm. Pengukuran otomatis dengan posisi
-kaki utuh juga memberikan hasil yang mendekati nilai sebenarnya. Namun,
-ketika kaki sedikit terpotong oleh frame, rata-rata hasil pengukuran
-meningkat menjadi 175,24 cm.
-
-Pada objek botol, rata-rata hasil pengukuran tinggi adalah 31,54 cm dari
-ukuran sebenarnya 32 cm. Sementara itu, lebar botol terukur rata-rata
-8,73 cm dari ukuran sebenarnya 9,0 cm.
+Pada objek botol, rata-rata hasil pengukuran tinggi adalah 31,54 cm dari ukuran sebenarnya 32 cm. Sementara itu, lebar botol terukur rata-rata 8,73 cm dari ukuran sebenarnya 9,0 cm.
 
 ### Perbandingan Stereo Camera dan Single Camera
-
 Pengukuran single camera menggunakan jarak tetap 265 cm (`--single-z 265`). Sementara itu, jarak botol dari kamera berubah selama video direkam. Agar perbandingannya lebih jelas, hasil pengukuran botol dikelompokkan berdasarkan jarak aktual yang tercatat pada CSV.
 
 **Pengukuran tinggi botol** (ukuran sebenarnya 32 cm):
