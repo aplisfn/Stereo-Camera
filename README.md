@@ -4,7 +4,7 @@ Mata kuliah: Pengolahan Citra dan Video\
 Nama: Alvis Shohan Fawwaz Nizar\
 NRP: 5024241019
 
-**Video demo:** \[Tambahkan tautan YouTube atau Google Drive\]
+**Video demo:** \[https://drive.google.com/file/d/1wWTQEyVimFRDEZ3N6lUuor3epwcqqmnb/view?usp=sharing\]
 
 ## 1. Setup
 
@@ -175,7 +175,6 @@ Pengujian dijalankan menggunakan perintah:
 python 04_measure.py --video video_stereo.avi --calib stereo_calibration.yaml --bench
 ```
 
-Spesifikasi perangkat: CPU ....
 
 Pipeline stereo membutuhkan waktu lebih lama karena memproses dua gambar
 dan menghitung disparity menggunakan StereoSGBM. Meskipun demikian,
