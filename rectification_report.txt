@@ -1,0 +1,6 @@
+Jumlah pasangan dipakai : 26
+Ukuran gambar           : (640, 480)
+RMS kiri / kanan / stereo : 0.1818 / 0.1704 / 0.2883 px
+Baseline |T|            : 10.592 cm   (T = [-10.583  -0.074  -0.438])
+Focal setelah rectify   : 605.85 px
+Error baris (|yL-yR|) setelah rectify: rata2 0.260 px, maks 0.646 px

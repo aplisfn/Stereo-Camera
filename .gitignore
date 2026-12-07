@@ -1,0 +1,10 @@
+# Large video files
+video_stereo.avi
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
